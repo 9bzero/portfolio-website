@@ -1,14 +1,14 @@
 import { useState } from 'react'
 
   const NAV = ['Home','About','Projects','Contact']
-  const SKILLS = ['TypeScript','React','Node.js','Express','PostgreSQL','Drizzle','Tailwind CSS','Vite','Git','REST APIs']
+  const SKILLS = ['TypeScript','React','Node.js','Express','SQLite','Zod','Tailwind CSS','Vite','Git','REST APIs']
   const PROJECTS = [
-    {title:'Task Manager',desc:'Full-stack app with REST API, PostgreSQL & React dashboard',tags:['React','Express','PostgreSQL'],link:'https://github.com/9bzero/task-manager'},
+    {title:'saudi-utils',desc:'Zero-dependency Saudi IBAN, mobile, CR/VAT, Hijri and SAR utilities',tags:['TypeScript','Validation'],link:'https://github.com/9bzero/saudi-utils'},
+    {title:'rtl-check',desc:'Arabic/BiDi text and CSS RTL checker — library, CLI and playground',tags:['TypeScript','RTL','CLI'],link:'https://github.com/9bzero/rtl-check'},
+    {title:'clipcheck',desc:'Local pre-publish checks for TikTok, Reels and Shorts clips',tags:['Node.js','ffmpeg'],link:'https://github.com/9bzero/clipcheck'},
     {title:'AlgoVis',desc:'Interactive visualizer for pathfinding & sorting algorithms',tags:['React','TypeScript','Canvas'],link:'https://github.com/9bzero/algo-vis'},
-    {title:'Kanban Board',desc:'Drag-and-drop project board — zero DnD libraries',tags:['React','TypeScript'],link:'https://github.com/9bzero/kanban-board'},
-    {title:'Expense Tracker',desc:'Finance tracker with live charts',tags:['React','Recharts'],link:'https://github.com/9bzero/expense-tracker'},
-    {title:'Markdown Editor',desc:'Split-pane live markdown editor',tags:['React','marked'],link:'https://github.com/9bzero/markdown-editor'},
-    {title:'Code Editor',desc:'Browser-based code editor with syntax highlighting',tags:['React','TypeScript'],link:'https://github.com/9bzero/code-editor'},
+    {title:'Task Manager',desc:'Full-stack app with React, Express, SQLite and Zod validation',tags:['React','Express','SQLite'],link:'https://github.com/9bzero/task-manager'},
+    {title:'env-check',desc:'Validate .env against .env.example without exposing values',tags:['Node.js','CLI','CI'],link:'https://github.com/9bzero/env-check'},
   ]
 
   const s: Record<string, React.CSSProperties> = {
@@ -25,14 +25,14 @@ import { useState } from 'react'
     return (
       <div style={{fontFamily:'Inter,system-ui,sans-serif',background:'#0f172a',color:'#e2e8f0',minHeight:'100vh'}}>
         <nav style={s.nav}>
-          <span style={{fontWeight:700,color:'#38bdf8',fontFamily:'JetBrains Mono,monospace',fontSize:'1.1rem'}}>1Sultan<span style={{color:'#475569'}}>.dev</span></span>
+          <span style={{fontWeight:700,color:'#38bdf8',fontFamily:'JetBrains Mono,monospace',fontSize:'1.1rem'}}>s<span style={{color:'#475569'}}>.dev</span></span>
           <div style={{display:'flex',gap:'1.5rem'}}>
             {NAV.map(n=><button key={n} onClick={()=>setActive(n)} style={{background:'none',border:'none',color:active===n?'#38bdf8':'#94a3b8',cursor:'pointer',fontWeight:500,fontSize:'0.9rem'}}>{n}</button>)}
           </div>
         </nav>
         <section style={s.hero}>
           <div style={{width:90,height:90,borderRadius:'50%',background:'linear-gradient(135deg,#0ea5e9,#38bdf8)',display:'flex',alignItems:'center',justifyContent:'center',fontSize:'2.5rem',marginBottom:'1.5rem',boxShadow:'0 0 40px rgba(56,189,248,0.3)'}}>👨‍💻</div>
-          <h1 style={s.h1}>Hi, I'm 1Sultan</h1>
+          <h1 style={s.h1}>Hi, I'm s</h1>
           <p style={{color:'#94a3b8',fontSize:'1.2rem',maxWidth:560,lineHeight:1.7,marginBottom:'2rem'}}>Full-Stack Developer crafting clean, purposeful software with <strong style={{color:'#38bdf8'}}>React</strong>, <strong style={{color:'#38bdf8'}}>TypeScript</strong> &amp; <strong style={{color:'#38bdf8'}}>Node.js</strong></p>
           <div style={{display:'flex',gap:'1rem',flexWrap:'wrap',justifyContent:'center'}}>
             <a href="https://github.com/9bzero" target="_blank" style={{...s.btn,background:'#38bdf8',color:'#0f172a',textDecoration:'none',display:'inline-block'}}>View GitHub →</a>
